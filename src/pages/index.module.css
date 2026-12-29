@@ -563,7 +563,12 @@
   }
 
   .bento4 {
-    grid-column: 3 / 5;
+    grid-column: 3;
+    grid-row: 2;
+  }
+
+  .bento5 {
+    grid-column: 4;
     grid-row: 2;
   }
 
@@ -625,34 +630,6 @@
     line-height: 1.25rem;
     text-align: center;
     color: var(--jy-text-2);
-  }
-
-  .bento4 .card {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas:
-      'type more'
-      'title more'
-      'text more';
-    column-gap: 2rem;
-    align-content: start;
-  }
-
-  .bento4 .cardType {
-    grid-area: type;
-  }
-
-  .bento4 .cardTitle {
-    grid-area: title;
-  }
-
-  .bento4 .cardText {
-    grid-area: text;
-  }
-
-  .bento4 .cardMore {
-    grid-area: more;
-    align-self: end;
   }
 
   @media (hover: hover) {

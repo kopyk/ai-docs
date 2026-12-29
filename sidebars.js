@@ -5,7 +5,7 @@ const sidebars = {
       type: 'category',
       label: 'AI documentation',
       collapsible: false,
-      items: ['ai/model-card', 'ai/rag-tutorial', 'ai/api-reference', 'ai/eval-rubric'],
+      items: ['ai/model-card', 'ai/rag-tutorial', 'ai/xai-cookbook', 'ai/api-reference', 'ai/eval-rubric'],
     },
   ],
   defenseSidebar: [

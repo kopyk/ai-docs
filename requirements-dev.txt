@@ -2,3 +2,4 @@
 # CI runs them on Python 3.12 (.github/workflows/ci.yml).
 pytest>=8
 PyYAML>=6
+openai==3.76.1  # real SDK, stubbed network, for tests/test_xai_cookbook.py; the page names this version

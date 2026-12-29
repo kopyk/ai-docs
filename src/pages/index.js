@@ -31,6 +31,14 @@ const aiDocs = [
     summary: 'RAG in Python with the Claude API',
   },
   {
+    to: '/docs/ai/xai-cookbook',
+    type: 'Cookbook',
+    title: 'Answer questions with the xAI API',
+    description:
+      'A first request, answers with citations the script checks, and error handling, in Python.',
+    summary: 'Checked citations with the xAI API',
+  },
+  {
     to: '/docs/ai/api-reference',
     type: 'API reference',
     title: 'Document classification endpoint',
