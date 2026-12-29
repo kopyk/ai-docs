@@ -39,8 +39,8 @@ update and edited and enhanced the 276/277 v1.1 guide, both published on Gainwel
 [Projects](/projects#gainwell-technologies-dc-medicaid-edi-companion-guides)). I have a B.A. in
 English from the University of Houston (December 2025).
 
-This site is where I show how I document AI systems and developer tools: a model card, a
-tutorial, an API reference and an evaluation rubric. Two defense and aerospace samples, a
+This site is where I show how I document AI systems and developer tools: a model card, two
+tutorials, an API reference and an evaluation rubric. Two defense and aerospace samples, a
 maintenance work package and an interface control document, are here too. My safety and compliance samples
 (family safety guides, a COPPA explainer, and a policy and procedure set) are at
 [jordanyan.com/docs](https://www.jordanyan.com/docs).
@@ -57,7 +57,7 @@ how I approached it, and how it was checked.
 
 ## How this site is built
 
-The site is built with [Docusaurus](https://docusaurus.io/). The tutorial's code and the API
+The site is built with [Docusaurus](https://docusaurus.io/). The tutorials' code and the API
 reference's OpenAPI file are tested automatically on every change, along with the ICD byte layout,
 the rubric's math and the model card's totals. The source is on
 [GitHub](https://github.com/kopyk/ai-docs).

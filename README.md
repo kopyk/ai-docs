@@ -3,7 +3,7 @@
 Source for [ai.jordanyan.com](https://ai.jordanyan.com), Jordan Yan's AI and developer documentation
 samples. The site is built with [Docusaurus](https://docusaurus.io/) 3.9 and has two sample sets:
 
-- **AI documentation:** model card, RAG tutorial, API reference, and LLM evaluation rubric
+- **AI documentation:** model card, RAG tutorial, xAI API cookbook, API reference, and LLM evaluation rubric
 - **Defense & aerospace:** maintenance procedure (work package) and interface control document
 
 Safety and compliance samples (family safety guides, a COPPA explainer, a policy and procedure set)
@@ -47,6 +47,7 @@ every push and pull request (Node 24, Python 3.12):
 |-------|----------------|---------------------|
 | `npm run build` | The site builds; broken internal links and anchors fail it | — |
 | `tests/test_rag_tutorial.py` | The Python blocks in `docs/ai/rag-tutorial.md` run as printed, including the command-line entry point, against `tests/fixtures/docs`, with a fake `anthropic` module in place of the SDK | Code tested in CI |
+| `tests/test_xai_cookbook.py` | The Python blocks in `docs/ai/xai-cookbook.md` run as printed on the page's own sample file, with the real `openai` package and a stub in place of the network. It does not contact the xAI API | Code tested in CI |
 | `tests/test_icd_layout.py` | The ICD's byte ranges are contiguous, match their types, total 32 bytes, fit after scaling, and the CRC covers every byte before it | Layout verified |
 | `tests/test_eval_rubric.py` | The rubric's results table adds up (pass counts, rates, overall, scored example) | Math verified |
 | `tests/test_model_card.py` | Frame counts sum to the stated test set; DoD principle and NIST AI RMF function names match the sources | Sources checked, Totals verified |

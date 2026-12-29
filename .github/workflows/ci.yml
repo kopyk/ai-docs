@@ -3,7 +3,7 @@
 #
 #   build    the site builds; broken internal links or anchors fail it (docusaurus.config.js)
 #   checks   pytest runs the sample checks in tests/ on Python 3.12:
-#            the RAG tutorial's code, the ICD byte layout, the eval rubric's math,
+#            the RAG tutorial's and xAI cookbook's code, the ICD byte layout, the eval rubric's math,
 #            the model card's totals and source names, the work package's steps,
 #            and the OpenAPI file against the API reference page
 #   openapi  Redocly CLI lints static/openapi/atlas-classify.yaml
